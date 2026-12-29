@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oidc-trust-check"
+version = "0.1.0"
+description = "Audit AWS IAM role trust policies for GitHub Actions OIDC mistakes: no sub condition, wildcard repos and branches"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Harjeet J L" }]
+keywords = ["aws", "iam", "oidc", "github-actions", "security", "devsecops"]
+
+[project.scripts]
+oidc-trust-check = "oidc_trust_check.cli:main"
+
+[tool.setuptools]
+packages = ["oidc_trust_check"]
